@@ -1,0 +1,6 @@
+{
+  "name": "Amani GPT",
+  "description": "Sleek, customizable Gemini client with advanced persona configurations and dual API key automatic failover routing.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

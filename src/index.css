@@ -1,0 +1,185 @@
+@import "tailwindcss";
+
+/* Pulsing background glow utilities */
+@keyframes fluid-pulse {
+  0%, 100% {
+    opacity: 0.2;
+    transform: scale(1.02);
+  }
+  50% {
+    opacity: 0.45;
+    transform: scale(0.98);
+  }
+}
+
+.animate-glow {
+  animation: fluid-pulse 8s ease-in-out infinite;
+}
+
+/* Gemini Liquid Flow Keyframes */
+@keyframes gemini-gradient-animation {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* Gemini Ambient Glow Orb movement */
+@keyframes gemini-orb {
+  0%, 100% {
+    transform: translate(0px, 0px) scale(1) rotate(0deg);
+  }
+  33% {
+    transform: translate(30px, -50px) scale(1.15) rotate(120deg);
+  }
+  66% {
+    transform: translate(-20px, 20px) scale(0.9) rotate(240deg);
+  }
+}
+
+.animate-gemini-flow {
+  background-size: 300% 300%;
+  animation: gemini-gradient-animation 12s ease infinite;
+}
+
+.animate-gemini-orb-1 {
+  animation: gemini-orb 18s infinite alternate ease-in-out;
+}
+
+.animate-gemini-orb-2 {
+  animation: gemini-orb 22s infinite alternate-reverse ease-in-out;
+  animation-delay: 2s;
+}
+
+/* Gemini Brand Gradient Backgrounds */
+.gemini-gradient-mesh {
+  background: linear-gradient(-45deg, #1e1b4b, #2e0f47, #0f172a, #1e1b4b);
+  background-size: 400% 400%;
+  animation: gemini-gradient-animation 15s ease infinite;
+}
+
+/* Gemini Signature Shimmer Text */
+.gemini-gradient-text {
+  background: linear-gradient(135deg, #4285f4 0%, #9b51e0 35%, #e244b4 70%, #ff7640 100%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-fill-color: transparent;
+  animation: gemini-gradient-animation 5s linear infinite;
+}
+
+/* Gemini Glowing buttons & borders */
+.gemini-glow-border {
+  position: relative;
+}
+.gemini-glow-border::after {
+  content: '';
+  position: absolute;
+  inset: -1px;
+  background: linear-gradient(135deg, #4285f4, #9b51e0, #e244b4, #ff7640);
+  border-radius: inherit;
+  z-index: -1;
+  opacity: 0.6;
+  filter: blur(4px);
+  transition: opacity 0.3s ease;
+}
+.gemini-glow-border:hover::after {
+  opacity: 1;
+  filter: blur(6px);
+}
+
+/* Beautiful custom glassy scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.2);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.4);
+}
+
+/* Typing indicator wave */
+@keyframes bounce-dots {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+.indicator-dot {
+  animation: bounce-dots 1.2s infinite ease-in-out;
+}
+
+.indicator-dot:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.indicator-dot:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+/* Custom Markdown formatting blocks */
+.markdown-body pre {
+  background-color: rgba(15, 23, 42, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 8px;
+  padding: 12px;
+  overflow-x: auto;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  margin: 12px 0;
+}
+
+.markdown-body code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  font-size: 0.875em;
+  padding: 2px 4px;
+  border-radius: 4px;
+}
+
+.markdown-body p {
+  margin-bottom: 8px;
+  line-height: 1.625;
+}
+
+.markdown-body ul, .markdown-body ol {
+  margin-left: 20px;
+  margin-bottom: 12px;
+  list-style-type: unset;
+}
+
+.markdown-body li {
+  margin-bottom: 4px;
+}
+
+.markdown-body table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 12px 0;
+}
+
+.markdown-body th, .markdown-body td {
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  padding: 8px 12px;
+  text-align: left;
+}
+
+.markdown-body th {
+  background-color: rgba(148, 163, 184, 0.1);
+}
